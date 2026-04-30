@@ -1,4 +1,4 @@
-# 🌐 Web Design Services — Landing Page
+# Web Design Services — Landing Page
 
 > Professional landing page for freelance web design services, built with vanilla HTML, CSS & JavaScript.
 
@@ -9,26 +9,25 @@
 
 ---
 
-## 🚀 Live Demo
 
-👉 **[Ver sitio en vivo](https://natillaw.github.io/web-design)**
+ **[View website live](https://natillaw.github.io/web-design)**
 
 ---
 
-## 📋 About
+## About
 
 A clean, responsive landing page designed to showcase freelance web design services. Built from scratch using only vanilla technologies — no frameworks, no dependencies.
 
 ### Highlights
 
-- ⚡ Fast load time — no external dependencies
-- 📱 Fully responsive design (mobile, tablet, desktop)
-- 🎨 Custom CSS animations and transitions
-- ♿ Semantic HTML for accessibility
+-  Fast load time — no external dependencies
+-  Fully responsive design (mobile, tablet, desktop)
+-  Custom CSS animations and transitions
+-  Semantic HTML for accessibility
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -38,7 +37,7 @@ A clean, responsive landing page designed to showcase freelance web design servi
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 web-design/
@@ -48,7 +47,7 @@ web-design/
 
 ---
 
-## 🏃 Run Locally
+##  Run Locally
 
 No build step needed. Just clone and open:
 
@@ -60,7 +59,7 @@ cd web-design
 
 ---
 
-## 📬 Contact
+##  Contact
 
 Have a project in mind? Let's talk.
 

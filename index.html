@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- Primary SEO -->
+<title>Nathaniel — Web Design & Landing Pages | Panama</title>
+<meta name="description" content="Professional Landing Page design and complete digital packages in Panama. Custom web design, social media kit, and ongoing maintenance. Contact me today."/>
+<meta name="keywords" content="landing page Panama, web design Panama, diseño web Panama, páginas web profesionales, diseño landing page, soluciones digitales Panama"/>
+<meta name="author" content="Nathaniel"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://natdev.tech/"/>
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn previews) -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://natdev.tech/"/>
+<meta property="og:title" content="Nathaniel — Web Design & Landing Pages | Panama"/>
+<meta property="og:description" content="High-impact Landing Pages and complete digital packages that convert visitors into clients. Custom design, social media kit, and maintenance."/>
+<meta property="og:image" content="https://natdev.tech/og-image.jpg"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:locale:alternate" content="es_PA"/>
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nathaniel — Web Design & Landing Pages | Panama"/>
+<meta name="twitter:description" content="High-impact Landing Pages and complete digital packages that convert visitors into clients."/>
+<meta name="twitter:image" content="https://natdev.tech/og-image.jpg"/>
+
+<!-- Schema.org Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nathaniel",
+  "jobTitle": "Web Designer & Developer",
+  "description": "Professional web designer specializing in Landing Pages and complete digital packages for businesses in Panama.",
+  "url": "https://natdev.tech",
+  "email": "nathanielweff@email.com",
+  "telephone": "+507-6816-2765",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Panama City",
+    "addressCountry": "PA"
+  },
+  "sameAs": [],
+  "offers": {
+    "@type": "Offer",
+    "name": "Landing Page & Digital Package",
+    "description": "Complete digital package including Landing Page design, social media kit, and ongoing maintenance."
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --black: #0a0a0a;
+    --white: #f5f2ed;
+    --gold: #b89a5a;
+    --gold-light: #d4b878;
+    --grey: #6b6560;
+    --grey-light: #c8c3bc;
+    --surface: #111109;
+    --border: rgba(184,154,90,0.2);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+    cursor: default;
+  }
+
+  /* LANG TOGGLE */
+  .lang-toggle {
+    position: fixed;
+    top: 28px; right: 40px;
+    z-index: 1000;
+    display: flex;
+    gap: 4px;
+    background: rgba(10,10,10,0.8);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 4px;
+    backdrop-filter: blur(12px);
+  }
+  .lang-btn {
+    background: none;
+    border: none;
+    color: var(--grey);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-radius: 1px;
+  }
+  .lang-btn.active {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(10,10,10,0.95) 0%, transparent 100%);
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--white);
+    text-transform: uppercase;
+  }
+  .nav-logo span { color: var(--gold); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 120px 40px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 50%, rgba(184,154,90,0.07) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 10% 80%, rgba(184,154,90,0.04) 0%, transparent 60%);
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(184,154,90,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,154,90,0.04) 1px, transparent 1px);
+    background-size: 80px 80px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    max-width: 900px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.2s forwards;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(52px, 8vw, 110px);
+    font-weight: 300;
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.4s forwards;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--grey-light);
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 52px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.6s forwards;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.8s forwards;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 16px 36px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: rgba(255,255,255,0.15);
+    transform: translateX(-100%);
+    transition: transform 0.3s;
+  }
+  .btn-primary:hover::after { transform: translateX(0); }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--border);
+    padding: 16px 36px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .btn-secondary:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 40px; left: 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: var(--grey);
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeUp 0.8s 1.2s forwards;
+  }
+  .scroll-line {
+    width: 40px; height: 1px;
+    background: var(--grey);
+    position: relative;
+    overflow: hidden;
+  }
+  .scroll-line::after {
+    content: '';
+    position: absolute; top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: var(--gold);
+    animation: scrollAnim 2s 1.5s infinite;
+  }
+
+  /* SLOGAN BAND */
+  .slogan-band {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 40px;
+    overflow: hidden;
+    background: rgba(184,154,90,0.03);
+  }
+  .slogan-track {
+    display: flex;
+    gap: 80px;
+    animation: marquee 20s linear infinite;
+    white-space: nowrap;
+    width: max-content;
+  }
+  .slogan-item {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  .slogan-item::after {
+    content: '◆';
+    font-size: 8px;
+    opacity: 0.5;
+  }
+
+  /* SERVICES */
+  .section {
+    padding: 120px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 0.35em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-label::before {
+    content: '';
+    display: block;
+    width: 30px; height: 1px;
+    background: var(--gold);
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 300;
+    line-height: 1.05;
+    margin-bottom: 70px;
+  }
+  .section-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+  }
+
+  .service-card {
+    background: var(--black);
+    padding: 48px 40px;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s;
+  }
+  .service-card:hover { background: rgba(184,154,90,0.04); }
+  .service-card:hover::before { transform: scaleX(1); }
+
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 300;
+    color: rgba(184,154,90,0.15);
+    line-height: 1;
+    margin-bottom: 24px;
+  }
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+  .service-desc {
+    font-size: 13px;
+    color: var(--grey-light);
+    line-height: 1.75;
+  }
+  .service-tags {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tag {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border);
+    padding: 4px 10px;
+  }
+
+  /* WHY */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .why-left .big-stat {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 120px;
+    font-weight: 300;
+    color: rgba(184,154,90,0.12);
+    line-height: 1;
+    margin-bottom: -20px;
+  }
+  .why-statement {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  .why-statement em { font-style: italic; color: var(--gold-light); }
+  .why-body {
+    font-size: 14px;
+    color: var(--grey-light);
+    line-height: 1.9;
+  }
+  .pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .pillar {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  .pillar:first-child { border-top: 1px solid var(--border); }
+  .pillar-icon {
+    color: var(--gold);
+    font-size: 20px;
+    padding-top: 2px;
+  }
+  .pillar-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 6px;
+  }
+  .pillar-text {
+    font-size: 13px;
+    color: var(--grey-light);
+    line-height: 1.7;
+  }
+
+  /* PROCESS */
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 60px;
+  }
+  .step {
+    background: var(--black);
+    padding: 40px 32px;
+    position: relative;
+  }
+  .step-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px;
+    font-weight: 300;
+    color: rgba(184,154,90,0.1);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+  .step-title {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .step-desc {
+    font-size: 13px;
+    color: var(--grey-light);
+    line-height: 1.7;
+  }
+
+  /* CONTACT */
+  .contact-section {
+    padding: 120px 40px;
+    background: var(--surface);
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-section::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(184,154,90,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .contact-inner {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+  }
+  .contact-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 6vw, 80px);
+    font-weight: 300;
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+  .contact-title em { font-style: italic; color: var(--gold-light); }
+  .contact-sub {
+    font-size: 15px;
+    color: var(--grey-light);
+    line-height: 1.8;
+    margin-bottom: 56px;
+  }
+  .contact-methods {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+  .contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 40px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+  }
+  .contact-btn.whatsapp {
+    background: var(--gold);
+    color: var(--black);
+    border: 1px solid var(--gold);
+  }
+  .contact-btn.whatsapp:hover { background: var(--gold-light); }
+  .contact-btn.email {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--border);
+  }
+  .contact-btn.email:hover { border-color: var(--gold); color: var(--gold); }
+  .contact-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+  .contact-note {
+    font-size: 12px;
+    color: var(--grey);
+    letter-spacing: 0.08em;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 32px 40px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .footer-logo span { color: var(--gold); }
+  .footer-copy {
+    font-size: 12px;
+    color: var(--grey);
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scrollAnim {
+    0% { left: -100%; }
+    50% { left: 0; }
+    100% { left: 100%; }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 20px 24px; }
+    .lang-toggle { top: 20px; right: 24px; }
+    .hero { padding: 100px 24px 60px; }
+    .hero-scroll { left: 24px; }
+    .section { padding: 80px 24px; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; gap: 40px; }
+    .why-left .big-stat { font-size: 80px; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .contact-section { padding: 80px 24px; }
+    footer { padding: 24px; }
+  }
+  @media (max-width: 600px) {
+    .process-steps { grid-template-columns: 1fr; }
+    .contact-methods { flex-direction: column; align-items: center; }
+    .contact-btn { width: 100%; justify-content: center; max-width: 320px; }
+  }
+
+  /* LANG DISPLAY */
+  [data-lang="es"] { display: none; }
+  body.lang-es [data-lang="en"] { display: none; }
+  body.lang-es [data-lang="es"] { display: block; }
+  body.lang-es span[data-lang="es"] { display: inline; }
+  body.lang-es span[data-lang="en"] { display: none; }
+  span[data-lang] { display: inline; }
+  body:not(.lang-es) span[data-lang="es"] { display: none; }
+
+  /* Scroll reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- LANG TOGGLE -->
+<div class="lang-toggle">
+  <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
+  <button class="lang-btn" onclick="setLang('es')" id="btn-es">ES</button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">N<span>.</span>Dev</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">
+      <span data-lang="en">Web Design & Digital Solutions</span>
+      <span data-lang="es">Diseño Web & Soluciones Digitales</span>
+    </p>
+    <h1 class="hero-title">
+      <span data-lang="en">Your brand<br/><em>deserves</em><br/>to be seen.</span>
+      <span data-lang="es">Tu marca<br/><em>merece</em><br/>ser vista.</span>
+    </h1>
+    <p class="hero-sub">
+      <span data-lang="en">I design and develop high-impact Landing Pages and complete digital packages that convert visitors into clients — with strategy, elegance, and results.</span>
+      <span data-lang="es">Diseño y desarrollo Landing Pages de alto impacto y paquetes digitales completos que convierten visitantes en clientes — con estrategia, elegancia y resultados.</span>
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">
+        <span data-lang="en">Start Your Project</span>
+        <span data-lang="es">Comienza tu Proyecto</span>
+      </a>
+      <a href="#services" class="btn-secondary">
+        <span data-lang="en">View Services</span>
+        <span data-lang="es">Ver Servicios</span>
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span data-lang="en">Scroll to explore</span>
+    <span data-lang="es">Explorar</span>
+  </div>
+</section>
+
+<!-- SLOGAN BAND -->
+<div class="slogan-band">
+  <div class="slogan-track">
+    <div class="slogan-item">
+      <span data-lang="en">Presence that converts</span>
+      <span data-lang="es">Presencia que convierte</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">Design with purpose</span>
+      <span data-lang="es">Diseño con propósito</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">Your digital identity, elevated</span>
+      <span data-lang="es">Tu identidad digital, elevada</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">From concept to launch</span>
+      <span data-lang="es">Del concepto al lanzamiento</span>
+    </div>
+    <!-- Duplicate for seamless loop -->
+    <div class="slogan-item">
+      <span data-lang="en">Presence that converts</span>
+      <span data-lang="es">Presencia que convierte</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">Design with purpose</span>
+      <span data-lang="es">Diseño con propósito</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">Your digital identity, elevated</span>
+      <span data-lang="es">Tu identidad digital, elevada</span>
+    </div>
+    <div class="slogan-item">
+      <span data-lang="en">From concept to launch</span>
+      <span data-lang="es">Del concepto al lanzamiento</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <p class="section-label reveal">
+    <span data-lang="en">What I offer</span>
+    <span data-lang="es">Lo que ofrezco</span>
+  </p>
+  <h2 class="section-title reveal">
+    <span data-lang="en">Complete digital<br/><em>packages</em> for your brand.</span>
+    <span data-lang="es">Paquetes digitales<br/><em>completos</em> para tu marca.</span>
+  </h2>
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-num">01</div>
+      <div class="service-name">
+        <span data-lang="en">Landing Page</span>
+        <span data-lang="es">Landing Page</span>
+      </div>
+      <p class="service-desc">
+        <span data-lang="en">A high-converting, professionally designed page that communicates your value and drives action from the first second.</span>
+        <span data-lang="es">Una página diseñada profesionalmente para comunicar tu valor y generar acción desde el primer segundo.</span>
+      </p>
+      <div class="service-tags">
+        <span class="tag">Responsive</span>
+        <span class="tag">Fast</span>
+        <span class="tag">SEO Ready</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02</div>
+      <div class="service-name">
+        <span data-lang="en">Social Media Kit</span>
+        <span data-lang="es">Kit para Redes Sociales</span>
+      </div>
+      <p class="service-desc">
+        <span data-lang="en">Branded visuals, optimized profile setup, and content templates aligned with your landing page identity.</span>
+        <span data-lang="es">Visuales de marca, configuración de perfiles optimizados y plantillas de contenido alineadas con tu identidad digital.</span>
+      </p>
+      <div class="service-tags">
+        <span class="tag">Instagram</span>
+        <span class="tag">Facebook</span>
+        <span class="tag">LinkedIn</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03</div>
+      <div class="service-name">
+        <span data-lang="en">Ongoing Maintenance</span>
+        <span data-lang="es">Mantenimiento Continuo</span>
+      </div>
+      <p class="service-desc">
+        <span data-lang="en">Regular updates, performance monitoring, content changes, and technical support so your site always performs at its best.</span>
+        <span data-lang="es">Actualizaciones regulares, monitoreo de rendimiento, cambios de contenido y soporte técnico para que tu sitio siempre funcione al máximo.</span>
+      </p>
+      <div class="service-tags">
+        <span class="tag">Monthly</span>
+        <span class="tag">Priority Support</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<section class="section" id="why">
+  <p class="section-label reveal">
+    <span data-lang="en">Why work with me</span>
+    <span data-lang="es">Por qué trabajar conmigo</span>
+  </p>
+  <div class="why-grid">
+    <div class="why-left reveal">
+      <div class="big-stat">100%</div>
+      <h2 class="why-statement">
+        <span data-lang="en">Committed to your<br/><em>digital success.</em></span>
+        <span data-lang="es">Comprometido con tu<br/><em>éxito digital.</em></span>
+      </h2>
+      <p class="why-body">
+        <span data-lang="en">Every project I take on gets my full attention, from the initial concept to the final launch. I don't deliver templates — I deliver tailored solutions that reflect your unique identity and business goals.</span>
+        <span data-lang="es">Cada proyecto que tomo recibe mi atención completa, desde el concepto inicial hasta el lanzamiento final. No entrego plantillas — entrego soluciones a medida que reflejan tu identidad única y objetivos de negocio.</span>
+      </p>
+    </div>
+    <div class="pillars reveal">
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">
+            <span data-lang="en">Custom Design</span>
+            <span data-lang="es">Diseño Personalizado</span>
+          </div>
+          <p class="pillar-text">
+            <span data-lang="en">No templates. Every pixel is designed specifically for your brand and your audience.</span>
+            <span data-lang="es">Sin plantillas. Cada pixel es diseñado específicamente para tu marca y tu audiencia.</span>
+          </p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">
+            <span data-lang="en">Fast Delivery</span>
+            <span data-lang="es">Entrega Rápida</span>
+          </div>
+          <p class="pillar-text">
+            <span data-lang="en">Clear timelines, no delays. Your project is delivered when promised.</span>
+            <span data-lang="es">Plazos claros, sin demoras. Tu proyecto se entrega cuando se prometió.</span>
+          </p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">
+            <span data-lang="en">Direct Communication</span>
+            <span data-lang="es">Comunicación Directa</span>
+          </div>
+          <p class="pillar-text">
+            <span data-lang="en">You work with me directly — not a team of strangers. Transparent, honest, always available.</span>
+            <span data-lang="es">Trabajas directamente conmigo — no con un equipo de desconocidos. Transparente, honesto, siempre disponible.</span>
+          </p>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">
+            <span data-lang="en">Results-Oriented</span>
+            <span data-lang="es">Orientado a Resultados</span>
+          </div>
+          <p class="pillar-text">
+            <span data-lang="en">Beautiful design that also performs. Every decision is made with conversion and growth in mind.</span>
+            <span data-lang="es">Diseño hermoso que también funciona. Cada decisión se toma con conversión y crecimiento en mente.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <p class="section-label reveal">
+    <span data-lang="en">How it works</span>
+    <span data-lang="es">Cómo funciona</span>
+  </p>
+  <h2 class="section-title reveal">
+    <span data-lang="en">Simple process,<br/><em>exceptional</em> results.</span>
+    <span data-lang="es">Proceso simple,<br/>resultados <em>excepcionales.</em></span>
+  </h2>
+  <div class="process-steps reveal">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-title">
+        <span data-lang="en">Discovery</span>
+        <span data-lang="es">Descubrimiento</span>
+      </div>
+      <p class="step-desc">
+        <span data-lang="en">We discuss your goals, brand, audience, and vision. I listen before I design.</span>
+        <span data-lang="es">Hablamos de tus objetivos, marca, audiencia y visión. Escucho antes de diseñar.</span>
+      </p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-title">
+        <span data-lang="en">Proposal</span>
+        <span data-lang="es">Propuesta</span>
+      </div>
+      <p class="step-desc">
+        <span data-lang="en">I present a tailored plan with structure, timeline, and deliverables clearly defined.</span>
+        <span data-lang="es">Presento un plan a medida con estructura, plazos y entregables claramente definidos.</span>
+      </p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-title">
+        <span data-lang="en">Design & Build</span>
+        <span data-lang="es">Diseño y Desarrollo</span>
+      </div>
+      <p class="step-desc">
+        <span data-lang="en">I design and develop your project with revision rounds to ensure everything is perfect.</span>
+        <span data-lang="es">Diseño y desarrollo tu proyecto con rondas de revisión para asegurar que todo sea perfecto.</span>
+      </p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-title">
+        <span data-lang="en">Launch & Support</span>
+        <span data-lang="es">Lanzamiento y Soporte</span>
+      </div>
+      <p class="step-desc">
+        <span data-lang="en">We go live together. Ongoing maintenance keeps your site sharp and up-to-date.</span>
+        <span data-lang="es">Salimos en vivo juntos. El mantenimiento continuo mantiene tu sitio actualizado y al máximo.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <p class="section-label reveal" style="justify-content:center;">
+      <span data-lang="en">Get in touch</span>
+      <span data-lang="es">Contáctame</span>
+    </p>
+    <h2 class="contact-title reveal">
+      <span data-lang="en">Ready to build<br/>something <em>remarkable?</em></span>
+      <span data-lang="es">¿Listo para crear<br/>algo <em>extraordinario?</em></span>
+    </h2>
+    <p class="contact-sub reveal">
+      <span data-lang="en">Let's talk about your project. No commitments, just a conversation about how I can help your brand grow online.</span>
+      <span data-lang="es">Hablemos de tu proyecto. Sin compromisos, solo una conversación sobre cómo puedo ayudar a tu marca a crecer en línea.</span>
+    </p>
+    <div class="contact-methods reveal">
+      <a href="https://wa.me/50768162765" class="contact-btn whatsapp" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp
+      </a>
+      <a href="https://mail.google.com/mail/?view=cm&to=nathanielweff@gmail.com" class="contact-btn email" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        <span data-lang="en">Send Email</span>
+        <span data-lang="es">Enviar Email</span>
+      </a>
+    </div>
+    <p class="contact-note reveal">
+      <span data-lang="en">Typically responds within 24 hours · Panama</span>
+      <span data-lang="es">Responde normalmente en 24 horas · Panamá</span>
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">N<span>.</span>Dev</div>
+  <p class="footer-copy">
+    <span data-lang="en">© 2025 Nathaniel · Web Design & Digital Solutions · Panama</span>
+    <span data-lang="es">© 2025 Nathaniel · Diseño Web & Soluciones Digitales · Panamá</span>
+  </p>
+</footer>
+
+<script>
+  // Language toggle
+  function setLang(lang) {
+    if (lang === 'es') {
+      document.body.classList.add('lang-es');
+      document.getElementById('btn-es').classList.add('active');
+      document.getElementById('btn-en').classList.remove('active');
+      document.documentElement.setAttribute('lang', 'es');
+      document.title = 'Nathaniel — Diseño Web & Landing Pages | Panamá';
+      document.querySelector('meta[name="description"]').setAttribute('content', 'Diseño profesional de Landing Pages y paquetes digitales completos en Panamá. Diseño web personalizado, kit para redes sociales y mantenimiento. Contáctame hoy.');
+    } else {
+      document.body.classList.remove('lang-es');
+      document.getElementById('btn-en').classList.add('active');
+      document.getElementById('btn-es').classList.remove('active');
+      document.documentElement.setAttribute('lang', 'en');
+      document.title = 'Nathaniel — Web Design & Landing Pages | Panama';
+      document.querySelector('meta[name="description"]').setAttribute('content', 'Professional Landing Page design and complete digital packages in Panama. Custom web design, social media kit, and ongoing maintenance. Contact me today.');
+    }
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
